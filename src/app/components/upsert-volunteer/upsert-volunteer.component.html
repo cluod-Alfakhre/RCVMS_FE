@@ -34,6 +34,38 @@
         />
       </div>
       <div class="controle">
+        <label for="email">البريد الالكتروني</label>
+        <input
+          class="size-large"
+          nbInput
+          name="email"
+          type="text"
+          placeholder="البريد الالكتروني"
+        />
+      </div>
+    </div>
+    <div class="flex-align gap">
+      <div class="controle">
+        <label for="firstName">الرقم الوطني</label>
+        <input
+          class="size-large"
+          nbInput
+          name="nationalNumber"
+          type="text"
+          placeholder="الرقم الوطني"
+        />
+      </div>
+      <div class="controle">
+        <label for="gender">الجنس</label>
+        <nb-select placeholder="اختر الجنس">
+          <nb-option value="">اختر الجنس</nb-option>
+          <nb-option value="0">ذكر</nb-option>
+          <nb-option value="1">انثى</nb-option>
+        </nb-select>
+      </div>
+    </div>
+    <div class="flex-align gap">
+      <div class="controle">
         <label for="birthDate">تاريخ الميلاد </label>
         <input
           class="size-large"
@@ -42,16 +74,6 @@
           type="date"
           placeholder="تاريخ الميلاد"
         />
-      </div>
-    </div>
-    <div class="flex-align gap">
-      <div class="controle">
-        <label for="gender">الجنس</label>
-        <nb-select placeholder="اختر الجنس">
-          <nb-option value="">اختر الجنس</nb-option>
-          <nb-option value="0">ذكر</nb-option>
-          <nb-option value="1">انثى</nb-option>
-        </nb-select>
       </div>
       <div class="controle">
         <label for="joinDate">تاريخ الانضمام </label>
@@ -79,23 +101,91 @@
         </nb-select>
       </div>
       <div class="controle">
-        <label for="membershipType">نوع العضوية</label>
-        <nb-select placeholder="اختر نوع العضوية">
-          <nb-option value="">اختر نوع العضوية</nb-option>
-          <nb-option value="0">عضو</nb-option>
-          <nb-option value="1">عضو نشط</nb-option>
+        <label for="jobStatus">الحالة الوظيفية</label>
+        <nb-select placeholder="اختر الحالة الوظيفية">
+          <nb-option value="">اختر الحالة الوظيفية</nb-option>
+          <nb-option value="0">موظف</nb-option>
+          <nb-option value="1">متطوع</nb-option>
         </nb-select>
       </div>
     </div>
-    <div class="controle">
-      <label for="phoneNumber">المدينة</label>
-      <input
-        class="size-large"
-        nbInput
-        name="city"
-        type="text"
-        placeholder="المدينة"
-      />
+    <div class="flex-align gap">
+      <div class="controle">
+        <label for="firstName">رقم الرخصة</label>
+        <input
+          class="size-large"
+          nbInput
+          name="licenseNumber"
+          type="text"
+          placeholder="رقم الرخصة"
+        />
+      </div>
+      <div class="controle">
+        <label for="licenseGrade">درجة الرخصة</label>
+        <input
+          class="size-large"
+          nbInput
+          name="licenseGrade"
+          type="text"
+          placeholder="درجة الرخصة"
+        />
+      </div>
+    </div>
+    <div class="flex-align gap">
+      <div class="controle">
+        <label for="city">المدينة</label>
+        <input
+          class="size-large"
+          nbInput
+          name="city"
+          type="text"
+          placeholder="المدينة"
+        />
+      </div>
+      <div class="controle">
+        <label for="address">العنوان</label>
+        <input
+          class="size-large"
+          nbInput
+          name="address"
+          type="text"
+          placeholder="العنوان"
+        />
+      </div>
+    </div>
+    <div class="flex-align gap">
+      <div class="controle">
+        <label for="education">المؤهل العلمي</label>
+        <input
+          class="size-large"
+          nbInput
+          name="education"
+          type="text"
+          placeholder="المؤهل العلمي"
+        />
+      </div>
+      <div class="controle">
+        <label for="jobPlace">جهة العمل</label>
+        <input
+          class="size-large"
+          nbInput
+          name="jobPlace"
+          type="text"
+          placeholder="جهة العمل"
+        />
+      </div>
+    </div>
+    <div class="flex-align gap">
+      <div class="controle">
+        <label for="nationality">الجنسية</label>
+        <input
+          class="size-large"
+          nbInput
+          name="nationality"
+          type="text"
+          placeholder="الجنسية"
+        />
+      </div>
     </div>
     <button status="danger" nbButton>حفظ</button>
   </div>
